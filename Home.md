@@ -118,9 +118,9 @@
 
 ### Контакты 
 
-e-mail: jobb_bbox@mail.ru
-phone : +7(928)198-98-11
-Лысенко Михаил
+* e-mail: jobb_bbox@mail.ru
+* phone : +7(928)198-98-11
+* Лысенко Михаил
 
 ***
 
